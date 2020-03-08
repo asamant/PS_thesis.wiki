@@ -1,0 +1,1 @@
+Using UPPAAL Stratego instead of UPPAAL, so make sure to point to the correct verifyta file.
